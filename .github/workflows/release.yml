@@ -61,7 +61,7 @@ jobs:
     steps:
       - name: Fetch secrets from Doppler
         id: doppler
-        uses: dopplerhq/secrets-fetch-action@v2.0.0
+        uses: dopplerhq/secrets-fetch-action@v2.0.1
         with:
           doppler-token: ${{ secrets.DOPPLER_TOKEN }}
           doppler-project: duckdb-embedded
